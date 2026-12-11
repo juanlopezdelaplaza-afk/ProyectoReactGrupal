@@ -1,0 +1,34 @@
+{
+    "images": [
+        {
+            "id": 1,
+            "url": "/src/assets/cruelOc.png",
+            "description": "oc cruel"
+        },
+        {
+            "id": 2,
+            "url": "/src/assets/scp_807.jpg",
+            "description": "A serene beach with crystal clear water."
+        },
+        {
+            "id": 3,
+            "url": "/src/assets/Miriko.jpg",
+            "description": "A bustling city skyline at night."
+        },
+        {
+            "id": 4,
+            "url": "/src/assets/pruska_poster1.png",
+            "description": "A dense forest with sunlight filtering through the trees."
+        },
+        {
+            "id": 5,
+            "url": "/src/assets/tetoYMikuESPAÑA.jpg",
+            "description": "A majestic mountain range with snow-capped peaks."
+        },
+        {
+            "id": 6,
+            "url": "/src/assets/dinoAmantes.jpg",
+            "description": "A tranquil lake surrounded by autumn foliage."
+        }
+    ]
+}                

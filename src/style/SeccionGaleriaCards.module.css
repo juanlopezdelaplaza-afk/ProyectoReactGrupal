@@ -1,0 +1,9 @@
+.seccion-galeria-cards {
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 90%;
+  gap: 8px;
+  padding: 20px;
+}
