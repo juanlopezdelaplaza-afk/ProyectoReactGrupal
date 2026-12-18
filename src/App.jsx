@@ -11,7 +11,6 @@ function App() {
     <HeaderInicioHome />
       <section id="center">
      <SeccionGaleriaCards />
-
       </section>
 
     </>
