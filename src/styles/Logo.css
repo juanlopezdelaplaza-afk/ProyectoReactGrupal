@@ -1,0 +1,20 @@
+.logoContainer
+{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  width: 30%;
+}
+
+.logoImage
+{
+  height: 2rem;
+  width: auto;
+  border-radius: 50%;
+  margin-left: 3%;
+}
+
+.logoName
+{
+  margin-left: 3%;
+}
