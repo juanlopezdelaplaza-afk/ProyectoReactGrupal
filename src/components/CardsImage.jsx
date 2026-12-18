@@ -1,4 +1,4 @@
-import  '../style/CardsImage.css'
+import  '../styles/CardsImage.css'
 import { useEffect, useState } from 'react'
 function CardsImage({ imagenSrc, alt }) {
     const  [noEscondido, setNoEscondido] = useState("")
