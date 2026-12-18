@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import CardsImage from "./CardsImage";
-import styles from "../style/SeccionGaleriaCards.module.css";
+import styles from "../styles/SeccionGaleriaCards.module.css";
 function SeccionGaleriaCards() {
   const [images, setImages] = useState([]);
   useEffect(() => {

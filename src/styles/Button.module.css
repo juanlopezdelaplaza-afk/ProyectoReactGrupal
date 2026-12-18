@@ -1,0 +1,21 @@
+.rectangular {
+    border-radius: 0;
+    background-color: var(--secondary-color);
+    border: 0.3rem;
+    padding: 0.5rem;
+}
+
+.bubble {
+    border-radius: 4rem;
+}
+
+.circular {
+    border-radius: 100%;
+    aspect-ratio: 1 / 1; 
+    border: 0.1rem solid var(--tertiary-color);
+}
+
+.simple {
+    border: 0;
+    background-color: rgb(0, 0, 0, 0%);
+}
