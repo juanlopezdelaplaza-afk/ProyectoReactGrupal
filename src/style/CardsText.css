@@ -1,0 +1,65 @@
+.cardBodyText{
+        border: solid black 1px;
+}
+
+.SeccionImagenCardText{
+    background-color: rgb(187, 206, 199);
+    border: solid black 1px;
+}
+
+
+.SeccionImagenCardText > img{
+    padding: 10px;
+    height: 370px; 
+    width: auto; 
+    flex-grow: 0; 
+    object-fit: contain; 
+}
+.cardInspecionar{
+    display: none !important; 
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    color: aliceblue;
+}
+.noEscondido{
+    display: block !important;
+}
+
+.imgInspecionar{
+    width: 100%;
+    height: 45%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.imgInspecionar > img{
+    height: 100%;
+}
+
+
+
+
+.HeaderCardText{
+    padding-left: 15px;
+    padding-right: 15px;
+    height: 30px;
+    background-color: rgb(148, 222, 186);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.textInspecionar{
+    display: block;
+    width: 80%;
+    padding: 20px;
+    margin: auto;
+    background-color: white;
+    color: #000;
+}
