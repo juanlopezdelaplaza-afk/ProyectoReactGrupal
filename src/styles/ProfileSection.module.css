@@ -1,0 +1,46 @@
+.profileSection {
+    background-color: var(--primary-color);
+    padding: 0.4rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.profile {
+    display: flex;
+    padding: 0.4rem;
+    gap: 0.8rem;
+    justify-content: stretch;
+    align-items: center;
+}
+
+.profileInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    width: 100%;
+    height: 100%;
+}
+
+.firstRow {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.secondRow {
+    display: inline-flex;
+    gap: 0.4rem;
+    align-items: center;
+}
+
+.follows {
+    display: flex;
+    gap: 1.2rem;
+    margin-left: 1rem;
+}
+
+.accent {
+    color: var(--secondary-color);
+    font-weight: 600;
+}
