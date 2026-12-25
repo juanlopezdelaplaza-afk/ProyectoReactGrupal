@@ -1,34 +1,166 @@
 {
-    "images": [
+    "Post": [
         {
             "id": 1,
-            "url": "/src/assets/cruelOc.png",
-            "description": "oc cruel"
+            "titulo": "oc cruel",
+            "contenidoMultimedia":{
+                "urlImagen": "/src/assets/cruelOc.png",
+                "urlTexto":"",
+                "urlAudio":"",
+                "urlVideo":""
+            },
+            "description": "oc cruel",
+            "tipo": "Imagen", 
+            "likes":100,
+            "rt":50,
+            "nameUser":"Juan Lopez",
+            "comentarios":[
+                {
+                   "userComent":"El_Pepe",
+                    "comentario":"Comentario ejemplo ejemplo ejemplo ejejemplo ejemplo ejemplo ejjemplo ejemplo ejemplo ej",
+                    "likse": 10
+                },
+                {
+                    
+                    "userComent":"POOOOOOOOOPOPPOP",
+                    "comentario":"dwjksndjnjnnijsndindjisj ninsdinidejemplo ejemplo ejemplo ejjemplo ejemplo ejemplo ej",
+                    "likse": 999
+                }
+            ]
+
         },
-        {
-            "id": 2,
-            "url": "/src/assets/scp_807.jpg",
-            "description": "A serene beach with crystal clear water."
-        },
+
         {
             "id": 3,
-            "url": "/src/assets/Miriko.jpg",
-            "description": "A bustling city skyline at night."
+            "contenidoMultimedia":{
+                "urlImagen": "/src/assets/Miriko.jpg",
+                "urlTexto":"",
+                "urlAudio":"",
+                "urlVideo":""
+            },
+            "titulo": "Miriko",
+            "description": "A bustling city skyline at night.",
+            "tipo": "Imagen",
+            "likes":100,
+            "rt":50,
+            "nameUser":"Juan Lopez",
+            "comentarios":[
+                {
+                   "userComent":"El_Pepe",
+                    "comentario":"Comentario ejemplo ejemplo ejemplo ejejemplo ejemplo ejemplo ejjemplo ejemplo ejemplo ej",
+                    "likse": 10
+                },
+                {
+                    
+                    "userComent":"POOOOOOOOOPOPPOP",
+                    "comentario":"dwjksndjnjnnijsndindjisj ninsdinidejemplo ejemplo ejemplo ejjemplo ejemplo ejemplo ej",
+                    "likse": 999
+                }
+            ]
         },
         {
             "id": 4,
-            "url": "/src/assets/pruska_poster1.png",
-            "description": "A dense forest with sunlight filtering through the trees."
+            "titulo": "Pruska Primer poster",
+            "contenidoMultimedia":{
+                "urlImagen": "/src/assets/pruska_poster1.png",
+                "urlTexto":"",
+                "urlAudio":"",
+                "urlVideo":""
+            },
+            "description": "A dense forest with sunlight filtering through the trees.",
+            "tipo": "Imagen",
+            "likes":100,
+            "rt":50,
+            "nameUser":"Juan Lopez",
+            "comentarios":[
+                {
+                   "userComent":"El_Pepe",
+                    "comentario":"Comentario ejemplo ejemplo ejemplo ejejemplo ejemplo ejemplo ejjemplo ejemplo ejemplo ej",
+                    "likse": 10
+                },
+                {
+                    
+                    "userComent":"POOOOOOOOOPOPPOP",
+                    "comentario":"dwjksndjnjnnijsndindjisj ninsdinidejemplo ejemplo ejemplo ejjemplo ejemplo ejemplo ej",
+                    "likse": 999
+                }
+            ]
         },
         {
             "id": 5,
-            "url": "/src/assets/tetoYMikuESPAÑA.jpg",
-            "description": "A majestic mountain range with snow-capped peaks."
+            "titulo": "Miku española",
+            "contenidoMultimedia":{
+                "urlImagen": "/src/assets/tetoYMikuESPAÑA.jpg",
+                "urlTexto":"",
+                "urlAudio":"",
+                "urlVideo":""
+            },
+            
+            "description": "A majestic mountain range with snow-capped peaks.",
+            "tipo": "Imagen",
+            "likes":100,
+            "rt":50,
+            "nameUser":"Juan Lopez",
+            "comentarios":[
+
+            ]
         },
         {
             "id": 6,
-            "url": "/src/assets/dinoAmantes.jpg",
-            "description": "A tranquil lake surrounded by autumn foliage."
+            "titulo": "Dino amantes ",
+            "contenidoMultimedia":{
+                "urlImagen": "/src/assets/dinoAmantes.jpg",
+                "urlTexto":"",
+                "urlAudio":"",
+                "urlVideo":""
+            },
+            "description": "A tranquil lake surrounded by autumn foliage.",
+            "tipo": "Imagen",
+            "likes":100,
+            "rt":50,
+            "nameUser":"Juan Lopez",
+            "comentarios":[
+                {
+                   "userComent":"El_Pepe",
+                    "comentario":"Comentario ejemplo ejemplo ejemplo ejejemplo ejemplo ejemplo ejjemplo ejemplo ejemplo ej",
+                    "likse": 10
+                },
+                {
+                    
+                    "userComent":"POOOOOOOOOPOPPOP",
+                    "comentario":"dwjksndjnjnnijsndindjisj ninsdinidejemplo ejemplo ejemplo ejjemplo ejemplo ejemplo ej",
+                    "likse": 999
+                }
+            ]
+        },   
+        {
+            "id": 13,
+            "contenidoMultimedia":{
+                "urlImagen": "/src/assets/scp_807.jpg",
+                "urlTexto":"/src/assets/12_1_Git_y_GitHub_Teoria.pdf",
+                "urlAudio":"",
+                "urlVideo":""
+            },
+            "titulo": "SCP-807",
+            "description": "lorem ipsum ewfmionfiwfenuininjnilorem ipsum ewfmionfiwfenuininjnilorem ipsum ewfmionfiwfenuininjnilorem ipsum ewfmionfiwfenuininjnilorem ipsum ewfmionfiwfenuininjnilorem ipsum ewfmionfiwfenuininjnilorem ipsum ewfmionfiwfenuininjnilorem ipsum ewfmionfiwfenuininjnilorem ipsum ewfmionfiwfenuininjnilorem ipsum ewfmionfiwfenuininjnilorem ipsum ewfmionfiwfenuininjnilorem ipsum ewfmionfiwfenuininjnilorem ipsum ewfmionfiwfenuininjni",
+            "tipo": "Texto",
+            "likes":100,
+            "rt":50,
+            "nameUser":"Juan Lopez",
+            "comentarios":[
+                {
+                   "userComent":"JOSENPR",
+                    "comentario":"Comentario ejemplo ejemplo ejemplo ejejemplo ejemplo ejemplo ejjemplo ejemplo ejemplo ej",
+                    "likse": 10
+                },
+                {
+                    
+                    "userComent":"TEXXXXXXXX",
+                    "comentario":"RTFDJNJJJJJJJJJJDJJJJJJJJJJJJJJJJJJJJJJJJJJJJ",
+                    "likse": 999
+                }
+            ]
         }
+
     ]
 }                
