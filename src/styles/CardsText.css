@@ -1,16 +1,15 @@
 .cardBodyText{
-        border: solid black 1px;
+    border: solid black 1px;
 }
 
 .SeccionImagenCardText{
     background-color: rgb(187, 206, 199);
-    border: solid black 1px;
+    padding: 10px;
 }
 
 
 .SeccionImagenCardText > img{
-    padding: 10px;
-    height: 370px; 
+    height: 300px; 
     width: auto; 
     flex-grow: 0; 
     object-fit: contain; 
@@ -48,11 +47,12 @@
 .HeaderCardText{
     padding-left: 15px;
     padding-right: 15px;
-    height: 30px;
+    height: 40px;
     background-color: rgb(148, 222, 186);
     display: flex;
     align-items: center;
     justify-content: space-between;
+    border-bottom: solid black 1px;
 }
 
 .textInspecionar{
@@ -62,4 +62,16 @@
     margin: auto;
     background-color: white;
     color: #000;
+}
+
+.PostSinImagen{
+    width: 330px;
+    height: 304px;
+    background-color: rgb(94, 185, 86);
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: hsl(59, 78%, 75%);
+    font-size:x-large;
 }

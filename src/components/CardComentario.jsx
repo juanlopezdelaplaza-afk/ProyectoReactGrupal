@@ -1,8 +1,31 @@
-function CardComentario() {
-    return (
+import style from "../styles/CardComentario.module.css";
+
+function CardComentario({ likes, userComent, comentario }) {
+  return (
     <>
-    
-    </> );
+      <div className={style["cardComentPost"]}>
+        
+        <div className={style["comentText"]}>
+            <div className={style["userInfoComent"]}> 
+                <div className={style["imagenUserComent"]}>Logo</div>
+                <div className={style["comentTextNameUser"]}>{userComent}</div>
+            </div>
+            <div className={style["comentTextComent"]}>{comentario}</div>
+        </div>
+         <div className={style["reactionComent"]}>
+                <div>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-heart-fill" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd" d="M8 1.314C12.438-3.248 23.534 4.735 8 15-7.534 4.736 3.562-3.248 8 1.314"/>
+                    </svg>
+                </div>
+                <div>
+                    {likes}
+                </div>
+
+            </div>
+      </div>
+    </>
+  );
 }
 
 export default CardComentario;

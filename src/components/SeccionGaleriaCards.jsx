@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import CardsImage from "./CardsImage";
 import styles from "../styles/SeccionGaleriaCards.module.css";
 import CardText from "./CardText";
-import PostDetallado from "./PostDetallado";
+import CardAudio from "./CardAudio";
 function SeccionGaleriaCards() {
   const [datos, setDatos] = useState([]);
   useEffect(() => {
@@ -13,7 +13,6 @@ function SeccionGaleriaCards() {
       })
       .catch((error) => console.error("Error fetching images:", error));
   }, []);
-    console.log(datos)
   return (
     <>
 
@@ -30,32 +29,45 @@ function SeccionGaleriaCards() {
           rt={dato.rt}
         />
         )} */}
-
-
-        
-          {datos.map((dato) => (
-            (dato.tipo === "Imagen" ? (
+      
+        {datos.map((dato) =>
+          dato.tipo === "Imagen" ? (
+            <div>
               <CardsImage
                 key={dato.id}
                 imagenSrc={dato.contenidoMultimedia.urlImagen}
                 alt={dato.description}
                 titulo={dato.titulo}
                 UserName={dato.nameUser}
-                descripcion={dato.description}
-
+                datos={dato}
               />
-            ):(
+            </div>
+          ) : dato.tipo === "Texto" ? (
+            <div>
+
               <CardText
                 key={dato.id}
                 texto={dato.description}
                 imagenSrc={dato.contenidoMultimedia.urlImagen}
                 titulo={dato.titulo}
-                descripcion={dato.description}
                 UserName={dato.nameUser}
+                datos={dato}
               />
-            )
-          )
-          ))}
+            </div>
+          ) : dato.tipo === "Audio" ? (
+            <div>
+
+              <CardAudio
+                key={dato.id}
+                texto={dato.description}
+                imagenSrc={dato.contenidoMultimedia.urlImagen}
+                titulo={dato.titulo}
+                UserName={dato.nameUser}
+                datos={dato}
+              />
+            </div>
+          ):<p> nada</p>
+        )}
 
       </div>
     </>

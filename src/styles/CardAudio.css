@@ -1,0 +1,33 @@
+.cardbodyAudio{
+    background-color: rgb(179, 142, 188);
+    border: 1px solid black;
+}
+.HeaderCardAudio{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-right: 10px;
+    padding-left: 10px;
+    border-bottom: 1px solid black;
+    background-color: rgb(185, 107, 194);
+
+    
+}
+.SeccionImagenCardAudio{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.SeccionImagenCardAudio > img{
+     width: 400px;
+     margin: 10px;
+}
+
+.EscucharAudio{
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100px;
+}

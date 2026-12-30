@@ -1,13 +1,16 @@
 import  '../styles/CardsImage.css'
-import { useEffect, useState } from 'react'
-function CardsImage({ imagenSrc, alt , titulo,UserName, descripcion}) {
-    const  [noEscondido, setNoEscondido] = useState("")
-    useEffect(() => {
-        console.log("noEscondido changed:" + noEscondido);
-    }, [noEscondido])
+import { useNavigate } from "react-router-dom";
+function CardsImage({ imagenSrc, alt , titulo,UserName, datos}) {
+    const navigate = useNavigate();
+
+     const irAPostDetallado = () => {
+    // Lo envías dentro de la propiedad "state"
+        navigate("/PostDetallado", { state: { datos: datos} });
+    };
+
     return (
         <>
-        <div className="cardbodyImagen" >
+        <div className="cardbodyImagen" onClick={irAPostDetallado} >
             <div className='HeaderCardImagen'>
                 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-image" viewBox="0 0 16 16">
                     <path d="M6.002 5.5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0"/>
@@ -24,24 +27,34 @@ function CardsImage({ imagenSrc, alt , titulo,UserName, descripcion}) {
                     
                 </div>
             </div>
-            <button onClick={()=>noEscondido == "noEscondido" ? setNoEscondido("") : setNoEscondido("noEscondido")} >
+            <div className='SeccionImagenCardImagen'>
                 <img src={imagenSrc} alt={alt} />
-            </button>
-            <div className={"cardInspecionar " + (noEscondido)} >
-                <div className='bodyDetalle'>
-                    <button onClick={()=>setNoEscondido("")} className="closeButton" >X</button>
-                    <img src={imagenSrc} alt={alt} />
-                    <div className='descripcionDetalle'>
-                        {descripcion}
-                    </div>
-                </div>
-                
-            </div>
+            </div>    
         </div>
-        
         
         </>
       );
 }
 
 export default CardsImage;
+
+    // import { useEffect, useState } from 'react'
+    // const  [noEscondido, setNoEscondido] = useState("")
+
+    // console.log(datos)
+    // useEffect(() => {
+    //     console.log("noEscondido changed:" + noEscondido);
+    // }, [noEscondido])
+
+// onClick={()=>noEscondido == "noEscondido" ? setNoEscondido("") : setNoEscondido("noEscondido")}
+{/* <button onClick={irAPaginaB}>Ir a post</button> */}
+{/* <div className={"cardInspecionar " + (noEscondido)} >
+   <div className='bodyDetalle'>
+       <button onClick={()=>setNoEscondido("")} className="closeButton" >X</button>
+       <img src={imagenSrc} alt={alt} />
+       <div className='descripcionDetalle'>
+           {descripcion}
+       </div>
+   </div>
+   
+/div> */}
