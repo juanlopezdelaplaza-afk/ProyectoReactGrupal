@@ -1,0 +1,37 @@
+.mobile
+{
+    display: none;
+}
+
+.pc
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.pc .icons
+{
+    font-size: 2rem;
+}
+
+@media (max-width: 768px)
+{
+    .mobile
+    {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        font-size: 2rem;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        padding: 1rem 0;
+    }
+
+    .pc
+    {
+        display: none;
+    }
+}
