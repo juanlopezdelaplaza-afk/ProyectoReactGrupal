@@ -1,0 +1,15 @@
+.headerStyle {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+.headerStyle .logo
+{
+    width: 20%;
+}
+
+.headerStyle .nav
+{
+    width: 80%;
+}

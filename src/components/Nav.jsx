@@ -19,7 +19,7 @@ function Nav()
             <p>Comisiones</p>
             <div className="icons">
                 <FaBell />
-            <TbMailFilled />
+                <TbMailFilled />
             </div>
         
         </div>
