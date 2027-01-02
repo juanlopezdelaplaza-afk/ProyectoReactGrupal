@@ -5,12 +5,8 @@ import Nav from "./Nav"
 function Header()
 {
     return <div className='headerStyle'>
-                <div className="logo">
-                    <Logo />
-                </div>
-                <div className="nav">
-                    <Nav />
-                </div>
+                <Logo />
+                <Nav />
             </div>
 }
 

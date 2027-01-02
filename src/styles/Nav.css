@@ -1,40 +1,50 @@
 .mobile
-{
-    display: none;
-}
-
-.pc
-{
-    display: flex;
-    flex-direction: row;
-    justify-content: space-around;
-    padding-top: 2%;
-}
-
-.pc .icons
-{
-    font-size: 2rem;
-    display: flex;
-    gap: 2rem;
-}
-
-@media (max-width: 768px)
-{
-    .mobile
     {
         display: flex;
         flex-direction: row;
         justify-content: space-around;
-        font-size: 2rem;
         position: fixed;
         bottom: 0;
         left: 0;
         width: 100%;
         padding: 1rem 0;
     }
+    
+    .mobile button
+    {
+        font-size: 2rem;
+    }
 
     .pc
     {
         display: none;
+    }
+
+@media (min-width: 768px)
+{
+    .mobile
+    {
+        display: none;
+    }
+
+    .pc
+    {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        width: 100%;
+        padding-top: 2%;
+    }
+
+    .pc .icons
+    {
+        font-size: 2rem;
+        display: flex;
+        gap: 2rem;
+    }
+
+    .pc button
+    {
+        font-size: 1.5rem;
     }
 }
