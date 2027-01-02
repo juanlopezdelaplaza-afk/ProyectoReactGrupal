@@ -1,0 +1,26 @@
+[
+    {
+       "id": 1,
+       "accountType": "artist",
+        "username": "robin_doblas",
+        "name": "Robin Doblas",
+        "profileImg": "https://picsum.photos/200",
+        "tags": ["Ilustradore", "Músique", "Escritore"],
+        "description": "",
+        "settings": {},
+        "followers": 4,
+        "following": 6
+    },
+    {
+       "id": 2,
+       "accountType": "writter",
+        "username": "blabla",
+        "name": "Pepe",
+        "profileImg": "https://picsum.photos/200",
+        "tags": ["Escritore"],
+        "description": "lorem impsum",
+        "settings": {},
+        "followers": 2,
+        "following": 10
+    }
+]
