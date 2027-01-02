@@ -5,9 +5,13 @@ import Nav from "./Nav"
 function Header()
 {
     return <div className='headerStyle'>
-        <Logo />
-        <Nav />
-    </div>
+                <div className="logo">
+                    <Logo />
+                </div>
+                <div className="nav">
+                    <Nav />
+                </div>
+            </div>
 }
 
 export default Header;
